@@ -1,0 +1,2744 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-18",
+  "machines": [
+    {
+      "name": "PAわんわんパラダイスCELEBRATION",
+      "type": "pachinko",
+      "maker": "サンスリー",
+      "unitPrice": 1.4,
+      "reading": "ぴーえーわんわんぱらだいすせれぶれーしょん",
+      "releaseYearMonth": "2024-10",
+      "makerGroup": "三洋系"
+    },
+    {
+      "name": "P大海物語5スペシャル",
+      "type": "pachinko",
+      "maker": "三洋物産",
+      "unitPrice": 1.6,
+      "reading": "ぴーだいかいものがたり5すぺしゃる",
+      "releaseYearMonth": "2024-11",
+      "makerGroup": "三洋系"
+    },
+    {
+      "name": "P宇宙戦艦ヤマト2202 -ONLY ONE- LIGHT Ver.",
+      "type": "pachinko",
+      "maker": "ビスティ",
+      "unitPrice": 1.6,
+      "reading": "ぴーうちゅうせんかんやまと2202おんりーわんらいとばーじょん",
+      "releaseYearMonth": "2023-02",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "e 新世紀エヴァンゲリオン 〜はじまりの記憶〜",
+      "type": "pachinko",
+      "maker": "ビスティ",
+      "unitPrice": 2.29,
+      "reading": "いーしんせいきえゔぁんげりおんはじまりのきおく",
+      "releaseYearMonth": "2025-12",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "A-SLOT+ 異世界かるてっと BT",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 2.5,
+      "reading": "えーすろっといせかいかるてっとびーてぃー",
+      "releaseYearMonth": "2026-04",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "A‐SLOT+ この素晴らしい世界に祝福を!",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 2.2,
+      "reading": "えーすろっとこのすばらしいせかいにしゅくふくを",
+      "releaseYearMonth": "2024-09",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "A‐SLOT+ ディスクアップ ULTRAREMIX",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 2.5,
+      "reading": "えーすろっとでぃすくあっぷうるとらりみっくす",
+      "releaseYearMonth": "2025-01",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "GI優駿倶楽部黄金",
+      "type": "slot",
+      "maker": "コナミ",
+      "unitPrice": 3.0,
+      "reading": "じーわんゆうしゅんくらぶおうごん",
+      "releaseYearMonth": "2024-02",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "HEY!エリートサラリーマン鏡",
+      "type": "slot",
+      "maker": "パオン・ディーピー",
+      "unitPrice": 3.3,
+      "reading": "へいえりーとさらりーまんかがみ",
+      "releaseYearMonth": "2022-12",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "L A-SLOT+開運JAPAN BT",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 2.9,
+      "reading": "えるえーすろっとかいうんじゃぱんびーてぃー",
+      "releaseYearMonth": "2027-02",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "L D4DJ Pachi‐Slot Mix",
+      "type": "slot",
+      "maker": "享楽",
+      "unitPrice": 2.6,
+      "reading": "えるでぃー4でぃーじぇーぱちすろっとみっくす",
+      "releaseYearMonth": "2024-08",
+      "makerGroup": "享楽"
+    },
+    {
+      "name": "L ToLOVEるダークネス",
+      "type": "slot",
+      "maker": "オリンピア",
+      "unitPrice": 4.3,
+      "reading": "えるとらぶるだーくねす",
+      "releaseYearMonth": "2024-06",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "L ToLOVEるダークネス トランスVer. 8.7",
+      "type": "slot",
+      "maker": "オリンピアエステート",
+      "unitPrice": 4.4,
+      "reading": "えるとらぶるだーくねすとらんすばーじょん87",
+      "releaseYearMonth": "2025-05",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "L ULTRAMAN",
+      "type": "slot",
+      "maker": "オッケー.",
+      "unitPrice": 3.2,
+      "reading": "えるうるとらまん",
+      "releaseYearMonth": "2025-06",
+      "makerGroup": "京楽系"
+    },
+    {
+      "name": "L ULTRAMAN 最終決戦",
+      "type": "slot",
+      "maker": "オッケー.",
+      "unitPrice": 3.6,
+      "reading": "えるうるとらまんさいしゅうけっせん",
+      "releaseYearMonth": "2026-07",
+      "makerGroup": "京楽系"
+    },
+    {
+      "name": "L にゃんこ大戦争 超神速",
+      "type": "slot",
+      "maker": "京楽",
+      "unitPrice": 3.9,
+      "reading": "えるにゃんこだいせんそうちょうしんそく",
+      "releaseYearMonth": "2025-01",
+      "makerGroup": "京楽系"
+    },
+    {
+      "name": "L ひぐらしのなく頃に 業",
+      "type": "slot",
+      "maker": "ディ・ライト",
+      "unitPrice": 2.4,
+      "reading": "えるひぐらしのなくころにごう",
+      "releaseYearMonth": "2023-11",
+      "makerGroup": "Daiichi系"
+    },
+    {
+      "name": "L アカメが斬る! 2",
+      "type": "slot",
+      "maker": "新日テクノロジー",
+      "unitPrice": 3.8,
+      "reading": "えるあかめがきる2",
+      "releaseYearMonth": "2024-07",
+      "makerGroup": "円谷フィールズ系"
+    },
+    {
+      "name": "L アズールレーン THE ANIMATION",
+      "type": "slot",
+      "maker": "京楽",
+      "unitPrice": 3.6,
+      "reading": "えるあずーるれーんじあにめーしょん",
+      "releaseYearMonth": "2025-08",
+      "makerGroup": "京楽系"
+    },
+    {
+      "name": "L ウルトラマンティガ",
+      "type": "slot",
+      "maker": "OK!!",
+      "unitPrice": 3.8,
+      "reading": "えるうるとらまんてぃが",
+      "releaseYearMonth": "2024-05",
+      "makerGroup": "京楽系"
+    },
+    {
+      "name": "L エヴァンゲリオン ～未来への創造～",
+      "type": "slot",
+      "maker": "ビスティ",
+      "unitPrice": 4.2,
+      "reading": "えるえゔぁんげりおんみらいへのそうぞう",
+      "releaseYearMonth": "2023-10",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "L ゴジラ対エヴァンゲリオン",
+      "type": "slot",
+      "maker": "ビスティ",
+      "unitPrice": 3.7,
+      "reading": "えるごじらたいえゔぁんげりおん",
+      "releaseYearMonth": "2024-02",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "L サラリーマン金太郎",
+      "type": "slot",
+      "maker": "エキサイト",
+      "unitPrice": 4.0,
+      "reading": "えるさらりーまんきんたろう",
+      "releaseYearMonth": "2025-01",
+      "makerGroup": "ニューギン系"
+    },
+    {
+      "name": "L ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+      "type": "slot",
+      "maker": "京楽",
+      "unitPrice": 3.5,
+      "reading": "えるそーどあーとおんらいんおるたなてぃぶがんげいるおんらいん",
+      "releaseYearMonth": "2026-11",
+      "makerGroup": "京楽系"
+    },
+    {
+      "name": "L リングにかけろ1 V",
+      "type": "slot",
+      "maker": "エフ",
+      "unitPrice": 3.2,
+      "reading": "えるりんぐにかけろ1ぶい",
+      "releaseYearMonth": "2023-12",
+      "makerGroup": "円谷フィールズ系"
+    },
+    {
+      "name": "L 仮面ライダー 7RIDERS",
+      "type": "slot",
+      "maker": "SUN SUN SUN",
+      "unitPrice": 3.3,
+      "reading": "えるかめんらいだー7らいだーず",
+      "releaseYearMonth": "2024-01",
+      "makerGroup": "京楽系"
+    },
+    {
+      "name": "L 仮面ライダー電王",
+      "type": "slot",
+      "maker": "享楽",
+      "unitPrice": 3.3,
+      "reading": "えるかめんらいだーでんおう",
+      "releaseYearMonth": "2025-03",
+      "makerGroup": "享楽"
+    },
+    {
+      "name": "L 新・必殺仕置人 回胴 CRASH SPEC",
+      "type": "slot",
+      "maker": "京楽",
+      "unitPrice": 3.2,
+      "reading": "えるしんひっさつしおきにんかいどうくらっしゅすぺっく",
+      "releaseYearMonth": "2024-11",
+      "makerGroup": "京楽系"
+    },
+    {
+      "name": "L 東京喰種",
+      "type": "slot",
+      "maker": "スパイキー",
+      "unitPrice": 4.1,
+      "reading": "えるとうきょうぐーる",
+      "releaseYearMonth": "2025-02",
+      "makerGroup": "円谷フィールズ系"
+    },
+    {
+      "name": "L 犬夜叉2",
+      "type": "slot",
+      "maker": "エフ",
+      "unitPrice": 4.2,
+      "reading": "えるいぬやしゃ2",
+      "releaseYearMonth": "2024-12",
+      "makerGroup": "円谷フィールズ系"
+    },
+    {
+      "name": "L 真・一騎当千",
+      "type": "slot",
+      "maker": "Daiichi",
+      "unitPrice": 3.3,
+      "reading": "えるしんいっきとうせん",
+      "releaseYearMonth": "2024-10",
+      "makerGroup": "Daiichi系"
+    },
+    {
+      "name": "L 絶対衝激Ⅳ",
+      "type": "slot",
+      "maker": "アイドル",
+      "unitPrice": 3.3,
+      "reading": "えるぜったいしょうげき4",
+      "releaseYearMonth": "2025-11",
+      "makerGroup": "Daiichi系"
+    },
+    {
+      "name": "L 絶対衝激～PLATONIC HEART～",
+      "type": "slot",
+      "maker": "スパイキー",
+      "unitPrice": 2.4,
+      "reading": "えるぜったいしょうげきぷらとにっくはーと",
+      "releaseYearMonth": "2025-06",
+      "makerGroup": "円谷フィールズ系"
+    },
+    {
+      "name": "LBアカギ-闇に降り立った天才-",
+      "type": "slot",
+      "maker": "ボーダー",
+      "unitPrice": 2.8,
+      "reading": "えるびーあかぎやみにおりたったてんさい",
+      "releaseYearMonth": "2027-02",
+      "makerGroup": "ボーダー"
+    },
+    {
+      "name": "LBアニスロSister Quest",
+      "type": "slot",
+      "maker": "カルミナ",
+      "unitPrice": 2.6,
+      "reading": "えるびーあにすろしすたーくえすと",
+      "releaseYearMonth": "2027-02",
+      "makerGroup": "カルミナ"
+    },
+    {
+      "name": "LBジャックポット",
+      "type": "slot",
+      "maker": "ヤーマ",
+      "unitPrice": 2.4,
+      "reading": "えるびーじゃっくぽっと",
+      "releaseYearMonth": "2025-06",
+      "makerGroup": "ベルコ系"
+    },
+    {
+      "name": "LBスロットGALFY",
+      "type": "slot",
+      "maker": "オーイズミ",
+      "unitPrice": 2.4,
+      "reading": "えるびーすろっとがるふぃ",
+      "releaseYearMonth": "2026-05",
+      "makerGroup": "オーイズミ"
+    },
+    {
+      "name": "LBトリプルクラウン",
+      "type": "slot",
+      "maker": "岡崎産業",
+      "unitPrice": 2.4,
+      "reading": "えるびーとりぷるくらうん",
+      "releaseYearMonth": "2025-07",
+      "makerGroup": "岡崎産業"
+    },
+    {
+      "name": "LBトリプルクラウンX‐300",
+      "type": "slot",
+      "maker": "清龍ゲームジャパン",
+      "unitPrice": 2.3,
+      "reading": "えるびーとりぷるくらうんえっくす300",
+      "releaseYearMonth": "2026-08",
+      "makerGroup": "清龍ゲームジャパン"
+    },
+    {
+      "name": "LBトリプルクラウンセブン",
+      "type": "slot",
+      "maker": "岡崎産業",
+      "unitPrice": 2.4,
+      "reading": "えるびーとりぷるくらうんせぶん",
+      "releaseYearMonth": "2026-04",
+      "makerGroup": "岡崎産業"
+    },
+    {
+      "name": "LBパチスロ ヱヴァンゲリヲン ～約束の扉～",
+      "type": "slot",
+      "maker": "ビスティ",
+      "unitPrice": 2.1,
+      "reading": "えるびーぱちすろえゔぁんげりおんやくそくのとびら",
+      "releaseYearMonth": "2025-07",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "LBパチスロ1000ちゃんA",
+      "type": "slot",
+      "maker": "オーイズミ",
+      "unitPrice": 2.6,
+      "reading": "えるびーぱちすろ1000ちゃんえー",
+      "releaseYearMonth": "2025-06",
+      "makerGroup": "オーイズミ"
+    },
+    {
+      "name": "LBパチスロ閃乱カグラ Burst Tension",
+      "type": "slot",
+      "maker": "オーイズミ",
+      "unitPrice": 2.8,
+      "reading": "えるびーぱちすろせんらんかぐらばーすとてんしょん",
+      "releaseYearMonth": "2027-02",
+      "makerGroup": "オーイズミ"
+    },
+    {
+      "name": "LBプレイボーイ",
+      "type": "slot",
+      "maker": "山佐ネクスト",
+      "unitPrice": 2.4,
+      "reading": "えるびーぷれいぼーい",
+      "releaseYearMonth": "2027-02",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "LBプレミアムうまい棒",
+      "type": "slot",
+      "maker": "オリンピアエステート",
+      "unitPrice": 2.2,
+      "reading": "えるびーぷれみあむうまいぼう",
+      "releaseYearMonth": "2025-06",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "LBワンダーヴィーナス",
+      "type": "slot",
+      "maker": "北電子",
+      "unitPrice": 2.6,
+      "reading": "えるびーわんだーゔぃーなす",
+      "releaseYearMonth": "2027-02",
+      "makerGroup": "北電子"
+    },
+    {
+      "name": "LB海スロ",
+      "type": "slot",
+      "maker": "サンスリー",
+      "unitPrice": 2.5,
+      "reading": "えるびーうみすろ",
+      "releaseYearMonth": "2027-02",
+      "makerGroup": "三洋系"
+    },
+    {
+      "name": "Lいざ! 番長",
+      "type": "slot",
+      "maker": "サボハニ",
+      "unitPrice": 3.5,
+      "reading": "えるいざばんちょう",
+      "releaseYearMonth": "2025-06",
+      "makerGroup": null
+    },
+    {
+      "name": "Lうしおととら白面決戦VH",
+      "type": "slot",
+      "maker": "Daiichi",
+      "unitPrice": 3.3,
+      "reading": "えるうしおととらはくめんけっせんぶいえいち",
+      "releaseYearMonth": "2025-04",
+      "makerGroup": "Daiichi系"
+    },
+    {
+      "name": "Lすーぱぁびん娘",
+      "type": "slot",
+      "maker": "ベルコ",
+      "unitPrice": 4.2,
+      "reading": "えるすーぱぁびんむすめ",
+      "releaseYearMonth": "2026-08",
+      "makerGroup": "ベルコ系"
+    },
+    {
+      "name": "Lでか島唄",
+      "type": "slot",
+      "maker": "平和",
+      "unitPrice": 3.7,
+      "reading": "えるでかしまうた",
+      "releaseYearMonth": "2027-03",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "Lアカマター",
+      "type": "slot",
+      "maker": "オーイズミ",
+      "unitPrice": 4.1,
+      "reading": "えるあかまたー",
+      "releaseYearMonth": "2026-12",
+      "makerGroup": "オーイズミ"
+    },
+    {
+      "name": "Lアクダマドライブ",
+      "type": "slot",
+      "maker": "サンスリー",
+      "unitPrice": 4.3,
+      "reading": "えるあくだまどらいぶ",
+      "releaseYearMonth": "2026-04",
+      "makerGroup": "三洋系"
+    },
+    {
+      "name": "Lアサルトリリィ",
+      "type": "slot",
+      "maker": "スパイキー",
+      "unitPrice": 3.1,
+      "reading": "えるあさるとりりぃ",
+      "releaseYearMonth": "2026-12",
+      "makerGroup": "円谷フィールズ系"
+    },
+    {
+      "name": "Lウマ娘プリティーダービー",
+      "type": "slot",
+      "maker": "京楽",
+      "unitPrice": 3.5,
+      "reading": "えるうまむすめぷりてぃーだーびー",
+      "releaseYearMonth": "2027-01",
+      "makerGroup": "京楽系"
+    },
+    {
+      "name": "Lガールズ＆パンツァー",
+      "type": "slot",
+      "maker": "オリンピア",
+      "unitPrice": 3.1,
+      "reading": "えるがーるずあんどぱんつぁー",
+      "releaseYearMonth": "2027-01",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "Lキングガルフ",
+      "type": "slot",
+      "maker": "岡崎産業",
+      "unitPrice": 3.6,
+      "reading": "えるきんぐがるふ",
+      "releaseYearMonth": "2027-03",
+      "makerGroup": "岡崎産業"
+    },
+    {
+      "name": "Lゲッターマウスブラザーズ BT",
+      "type": "slot",
+      "maker": "メーシー",
+      "unitPrice": 2.6,
+      "reading": "えるげったーまうすぶらざーずびーてぃー",
+      "releaseYearMonth": "2027-02",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "Lゴジラ",
+      "type": "slot",
+      "maker": "ニューギン",
+      "unitPrice": 5.2,
+      "reading": "えるごじら",
+      "releaseYearMonth": "2025-04",
+      "makerGroup": "ニューギン系"
+    },
+    {
+      "name": "Lゴブリンスレイヤー",
+      "type": "slot",
+      "maker": "オレンジ",
+      "unitPrice": 4.2,
+      "reading": "えるごぶりんすれいやー",
+      "releaseYearMonth": "2023-04",
+      "makerGroup": "藤商事系"
+    },
+    {
+      "name": "LシャカRUSH",
+      "type": "slot",
+      "maker": "マルホン",
+      "unitPrice": 3.5,
+      "reading": "えるしゃからっしゅ",
+      "releaseYearMonth": "2027-01",
+      "makerGroup": "マルホン"
+    },
+    {
+      "name": "Lシンデュアリティ ノワール",
+      "type": "slot",
+      "maker": "スパイキー",
+      "unitPrice": 3.6,
+      "reading": "えるしんでゅありてぃのわーる",
+      "releaseYearMonth": "2027-01",
+      "makerGroup": "円谷フィールズ系"
+    },
+    {
+      "name": "Lストライクウィッチーズ2",
+      "type": "slot",
+      "maker": "サンスリー",
+      "unitPrice": 3.6,
+      "reading": "えるすとらいくうぃっちーず2",
+      "releaseYearMonth": "2024-02",
+      "makerGroup": "三洋系"
+    },
+    {
+      "name": "Lスーパービンゴネオ",
+      "type": "slot",
+      "maker": "ベルコ",
+      "unitPrice": 4.3,
+      "reading": "えるすーぱーびんごねお",
+      "releaseYearMonth": "2024-12",
+      "makerGroup": "ベルコ系"
+    },
+    {
+      "name": "Lゾン100-ゾンビになるまでにしたい100のこと-",
+      "type": "slot",
+      "maker": "サンスリー",
+      "unitPrice": 3.3,
+      "reading": "えるぞん100ぞんびになるまでにしたい100のこと",
+      "releaseYearMonth": "2027-03",
+      "makerGroup": "三洋系"
+    },
+    {
+      "name": "Lタクトオーパス デスティニー",
+      "type": "slot",
+      "maker": "アムテックス",
+      "unitPrice": 3.2,
+      "reading": "えるたくとおーぱすですてぃにー",
+      "releaseYearMonth": "2026-05",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "Lダブルアタック2 with OZS‐1000&RAPHAEL",
+      "type": "slot",
+      "maker": "オーイズミ",
+      "unitPrice": 3.8,
+      "reading": "えるだぶるあたっく2うぃずおーぜっとえす1000らふぁえる",
+      "releaseYearMonth": "2024-11",
+      "makerGroup": "オーイズミ"
+    },
+    {
+      "name": "Lダーリン・イン・ザ・フランキス",
+      "type": "slot",
+      "maker": "スパイキー",
+      "unitPrice": 4.0,
+      "reading": "えるだーりんいんざふらんきす",
+      "releaseYearMonth": "2025-08",
+      "makerGroup": "円谷フィールズ系"
+    },
+    {
+      "name": "Lデジスロ BT",
+      "type": "slot",
+      "maker": "ベルコ",
+      "unitPrice": 2.4,
+      "reading": "えるでじすろびーてぃー",
+      "releaseYearMonth": "2027-02",
+      "makerGroup": "ベルコ系"
+    },
+    {
+      "name": "Lドラゴンズドグマ2",
+      "type": "slot",
+      "maker": "レオスター",
+      "unitPrice": 4.3,
+      "reading": "えるどらごんずどぐま2",
+      "releaseYearMonth": "2027-03",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "Lバキ 強くなりたくば喰らえ!!!",
+      "type": "slot",
+      "maker": "オリンピア",
+      "unitPrice": 3.7,
+      "reading": "えるばきつよくなりたくばくらえ",
+      "releaseYearMonth": "2022-11",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "Lバジリスク-甲賀忍法帖-Ⅳ",
+      "type": "slot",
+      "maker": "アクロス",
+      "unitPrice": 3.3,
+      "reading": "えるばじりすくこうがにんぽうちょう4",
+      "releaseYearMonth": "2026-12",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "Lバンドリ!",
+      "type": "slot",
+      "maker": "オリンピアエステート",
+      "unitPrice": 3.7,
+      "reading": "えるばんどり",
+      "releaseYearMonth": "2024-11",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "Lパチスロ ありふれた職業で世界最強",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 3.1,
+      "reading": "えるぱちすろありふれたしょくぎょうでせかいさいきょう",
+      "releaseYearMonth": "2025-02",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロ からくりサーカス2",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 4.1,
+      "reading": "えるぱちすろからくりさーかす2",
+      "releaseYearMonth": "2026-07",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロ もののがたり",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 4.3,
+      "reading": "えるぱちすろもののがたり",
+      "releaseYearMonth": "2027-01",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロ ゴジラ対エヴァンゲリオン2",
+      "type": "slot",
+      "maker": "ビスティ",
+      "unitPrice": 3.7,
+      "reading": "えるぱちすろごじらたいえゔぁんげりおん2",
+      "releaseYearMonth": "2026-11",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロ シン・エヴァンゲリオン",
+      "type": "slot",
+      "maker": "ビスティ",
+      "unitPrice": 3.2,
+      "reading": "えるぱちすろしんえゔぁんげりおん",
+      "releaseYearMonth": "2025-01",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロ ダンベル何キロ持てる?",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 4.0,
+      "reading": "えるぱちすろだんべるなんきろもてる",
+      "releaseYearMonth": "2024-12",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロ マクロスフロンティア4",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 3.3,
+      "reading": "えるぱちすろまくろすふろんてぃあ4",
+      "releaseYearMonth": "2024-01",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロ 喰霊‐零‐Re",
+      "type": "slot",
+      "maker": "オーイズミ",
+      "unitPrice": 2.6,
+      "reading": "えるぱちすろがれいぜろり",
+      "releaseYearMonth": "2026-08",
+      "makerGroup": "オーイズミ"
+    },
+    {
+      "name": "Lパチスロ 彼女、お借りします",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 3.6,
+      "reading": "えるぱちすろかのじょおかりします",
+      "releaseYearMonth": "2026-09",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロ 機動戦士ガンダムSEED",
+      "type": "slot",
+      "maker": "ビスティ",
+      "unitPrice": 4.0,
+      "reading": "えるぱちすろきどうせんしがんだむしーど",
+      "releaseYearMonth": "2025-05",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロ 機動戦士ガンダムユニコーン 覚醒DRIVE",
+      "type": "slot",
+      "maker": "ビスティ",
+      "unitPrice": 3.7,
+      "reading": "えるぱちすろきどうせんしがんだむゆにこーんかくせいどらいぶ",
+      "releaseYearMonth": "2026-04",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロ 炎炎ノ消防隊",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 3.1,
+      "reading": "えるぱちすろえんえんのしょうぼうたい",
+      "releaseYearMonth": "2024-05",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロ 炎炎ノ消防隊2",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 3.2,
+      "reading": "えるぱちすろえんえんのしょうぼうたい2",
+      "releaseYearMonth": "2026-02",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロ 革命機ヴァルヴレイヴ2",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 4.2,
+      "reading": "えるぱちすろかくめいきゔぁるゔれいゔ2",
+      "releaseYearMonth": "2025-11",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロうみねこのなく頃に2",
+      "type": "slot",
+      "maker": "オーイズミ",
+      "unitPrice": 2.2,
+      "reading": "えるぱちすろうみねこのなくころに2",
+      "releaseYearMonth": "2026-02",
+      "makerGroup": "オーイズミ"
+    },
+    {
+      "name": "Lパチスロうる星やつら",
+      "type": "slot",
+      "maker": "ニューギン",
+      "unitPrice": 3.3,
+      "reading": "えるぱちすろうるせいやつら",
+      "releaseYearMonth": "2024-04",
+      "makerGroup": "ニューギン系"
+    },
+    {
+      "name": "Lパチスロガールズ&パンツァー 最終章",
+      "type": "slot",
+      "maker": "オリンピア",
+      "unitPrice": 3.2,
+      "reading": "えるぱちすろがーるずぱんつぁーさいしゅうしょう",
+      "releaseYearMonth": "2024-02",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "Lパチスロ戦姫絶唱シンフォギア 正義の歌",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 3.9,
+      "reading": "えるぱちすろせんきぜっしょうしんふぉぎあせいぎのうた",
+      "releaseYearMonth": "2024-07",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "Lパチスロ閃乱カグラ2 SHINOVI MASTER",
+      "type": "slot",
+      "maker": "オーイズミ",
+      "unitPrice": 3.2,
+      "reading": "えるぱちすろせんらんかぐら2しのびますたー",
+      "releaseYearMonth": "2024-09",
+      "makerGroup": "オーイズミ"
+    },
+    {
+      "name": "Lブルーリフレクション帝",
+      "type": "slot",
+      "maker": "オリンピア",
+      "unitPrice": 3.6,
+      "reading": "えるぶるーりふれくしょんてい",
+      "releaseYearMonth": "2026-12",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "Lベルセルク無双",
+      "type": "slot",
+      "maker": "EXCITE",
+      "unitPrice": 3.2,
+      "reading": "えるべるせるくむそう",
+      "releaseYearMonth": "2023-06",
+      "makerGroup": "ニューギン系"
+    },
+    {
+      "name": "Lマジカルハロウィン9",
+      "type": "slot",
+      "maker": "コナミアミューズメント",
+      "unitPrice": 3.25,
+      "reading": "えるまじかるはろうぃん9",
+      "releaseYearMonth": "2027-03",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "LモンキーターンRED",
+      "type": "slot",
+      "maker": "セブンリーグ",
+      "unitPrice": 4.0,
+      "reading": "えるもんきーたーんれっど",
+      "releaseYearMonth": "2027-01",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "Lライザのアトリエ 常闇の女王と秘密の隠れ家",
+      "type": "slot",
+      "maker": "北電子",
+      "unitPrice": 3.3,
+      "reading": "えるらいざのあとりえとこやみのじょおうとひみつのかくれが",
+      "releaseYearMonth": "2027-01",
+      "makerGroup": "北電子"
+    },
+    {
+      "name": "Lラブ嬢3～Wご指名はいかがですか?～",
+      "type": "slot",
+      "maker": "アムテックス",
+      "unitPrice": 3.0,
+      "reading": "えるらぶじょう3だぶるごしめいはいかがですか",
+      "releaseYearMonth": "2023-12",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "Lルパン三世 大航海者の秘宝",
+      "type": "slot",
+      "maker": "平和",
+      "unitPrice": 4.0,
+      "reading": "えるるぱんさんせいだいこうかいしゃのひほう",
+      "releaseYearMonth": "2024-12",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "Lヴィヴィフローライトアイズソング",
+      "type": "slot",
+      "maker": "大都技研",
+      "unitPrice": 3.3,
+      "reading": "えるゔぃゔぃふろーらいとあいずそんぐ",
+      "releaseYearMonth": "2026-11",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "L不二子BT",
+      "type": "slot",
+      "maker": "アムテックス",
+      "unitPrice": 2.1,
+      "reading": "えるふじこびーてぃー",
+      "releaseYearMonth": "2025-12",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "L主役は銭形4",
+      "type": "slot",
+      "maker": "オリンピア",
+      "unitPrice": 3.7,
+      "reading": "えるしゅやくはぜにがた4",
+      "releaseYearMonth": "2023-05",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "L主役は銭形5",
+      "type": "slot",
+      "maker": "オリンピア",
+      "unitPrice": 4.4,
+      "reading": "えるしゅやくはぜにがた5",
+      "releaseYearMonth": "2025-10",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "L南国育ち",
+      "type": "slot",
+      "maker": "オリンピア",
+      "unitPrice": 3.7,
+      "reading": "えるなんごくそだち",
+      "releaseYearMonth": "2024-03",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "L南国育ち SPECIAL",
+      "type": "slot",
+      "maker": "アムテックス",
+      "unitPrice": 3.6,
+      "reading": "えるなんごくそだちすぺしゃる",
+      "releaseYearMonth": "2026-07",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "L咲‐Saki‐ 頂上決戦",
+      "type": "slot",
+      "maker": "三洋物産",
+      "unitPrice": 3.2,
+      "reading": "えるさきちょうじょうけっせん",
+      "releaseYearMonth": "2025-08",
+      "makerGroup": "三洋系"
+    },
+    {
+      "name": "L大工の源さん 超夢源",
+      "type": "slot",
+      "maker": "サンスリー",
+      "unitPrice": 4.2,
+      "reading": "えるだいくのげんさんちょうむげん",
+      "releaseYearMonth": "2023-11",
+      "makerGroup": "三洋系"
+    },
+    {
+      "name": "L少女☆歌劇 レヴュースタァライト ‐The SLOT‐",
+      "type": "slot",
+      "maker": "オーイズミ",
+      "unitPrice": 2.9,
+      "reading": "えるしょうじょかげきれゔゅーすたぁらいとざすろっと",
+      "releaseYearMonth": "2025-03",
+      "makerGroup": "オーイズミ"
+    },
+    {
+      "name": "L島娘",
+      "type": "slot",
+      "maker": "オリンピア",
+      "unitPrice": 5.1,
+      "reading": "えるしまむすめ",
+      "releaseYearMonth": "2025-01",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "L戦国乙女4 戦乱に閃く炯眼の軍師",
+      "type": "slot",
+      "maker": "オリンピアエステート",
+      "unitPrice": 3.4,
+      "reading": "えるせんごくおとめ4せんらんにひらめくけいがんのぐんし",
+      "releaseYearMonth": "2023-09",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "L戦国乙女5 業火を穿つ宿焔の双刃",
+      "type": "slot",
+      "maker": "オリンピア",
+      "unitPrice": 3.5,
+      "reading": "えるせんごくおとめ5ごうかをうがつしゅくえんのそうじん",
+      "releaseYearMonth": "2026-06",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "L戦国恋姫2",
+      "type": "slot",
+      "maker": "オレンジ",
+      "unitPrice": 1.9,
+      "reading": "えるせんごくこいひめ2",
+      "releaseYearMonth": "2027-02",
+      "makerGroup": "藤商事系"
+    },
+    {
+      "name": "L海人",
+      "type": "slot",
+      "maker": "岡崎産業",
+      "unitPrice": 4.0,
+      "reading": "えるうみんちゅ",
+      "releaseYearMonth": "2026-10",
+      "makerGroup": "岡崎産業"
+    },
+    {
+      "name": "L無職転生～異世界行ったら本気だす～",
+      "type": "slot",
+      "maker": "ニューギン",
+      "unitPrice": 3.7,
+      "reading": "えるむしょくてんせいいせかいいったらほんきだす",
+      "releaseYearMonth": "2025-12",
+      "makerGroup": "ニューギン系"
+    },
+    {
+      "name": "L牙狼 闇を照らす者",
+      "type": "slot",
+      "maker": "サンセイR&D",
+      "unitPrice": 3.6,
+      "reading": "えるがろやみをてらすもの",
+      "releaseYearMonth": "2026-11",
+      "makerGroup": "サンセイR&D"
+    },
+    {
+      "name": "L範馬刃牙",
+      "type": "slot",
+      "maker": "オリンピア",
+      "unitPrice": 3.3,
+      "reading": "えるはんまばき",
+      "releaseYearMonth": "2025-02",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "L緋弾のアリア緋緋神降臨",
+      "type": "slot",
+      "maker": "オレンジ",
+      "unitPrice": 4.1,
+      "reading": "えるひだんのありあひひしんこうりん",
+      "releaseYearMonth": "2027-01",
+      "makerGroup": "藤商事系"
+    },
+    {
+      "name": "L聖闘士星矢 海皇覚醒 CUSTOM EDITION",
+      "type": "slot",
+      "maker": "SANYO",
+      "unitPrice": 4.0,
+      "reading": "えるせいんとせいやかいおうかくせいかすたむえでぃしょん",
+      "releaseYearMonth": "2024-06",
+      "makerGroup": "三洋系"
+    },
+    {
+      "name": "L聖闘士星矢 黄金十二宮",
+      "type": "slot",
+      "maker": "サンスリー",
+      "unitPrice": 3.8,
+      "reading": "えるせいんとせいやおうごんじゅうにきゅう",
+      "releaseYearMonth": "2026-11",
+      "makerGroup": "三洋系"
+    },
+    {
+      "name": "L花笠",
+      "type": "slot",
+      "maker": "ネット",
+      "unitPrice": 5.1,
+      "reading": "えるはながさ",
+      "releaseYearMonth": "2025-05",
+      "makerGroup": "ネット系"
+    },
+    {
+      "name": "L荒野のコトブキ飛行隊",
+      "type": "slot",
+      "maker": "スパイキー",
+      "unitPrice": 3.2,
+      "reading": "えるこうやのことぶきひこうたい",
+      "releaseYearMonth": "2025-10",
+      "makerGroup": "円谷フィールズ系"
+    },
+    {
+      "name": "L蒼穹のファフナーEXODUS BT Ver.",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 2.5,
+      "reading": "えるそうきゅうのふぁふなーえぐぞだすびーてぃーばーじょん",
+      "releaseYearMonth": "2027-02",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "L虚構推理",
+      "type": "slot",
+      "maker": "D-light",
+      "unitPrice": 3.4,
+      "reading": "えるきょこうすいり",
+      "releaseYearMonth": "2026-04",
+      "makerGroup": "Daiichi系"
+    },
+    {
+      "name": "L転生王女と天才令嬢の魔法革命",
+      "type": "slot",
+      "maker": "オリンピアエステート",
+      "unitPrice": 3.3,
+      "reading": "えるてんせいおうじょとてんさいれいじょうのまほうかくめい",
+      "releaseYearMonth": "2026-10",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "L邪神ちゃんドロップキック",
+      "type": "slot",
+      "maker": "サンスリー",
+      "unitPrice": 3.4,
+      "reading": "えるじゃしんちゃんどろっぷきっく",
+      "releaseYearMonth": "2026-08",
+      "makerGroup": "三洋系"
+    },
+    {
+      "name": "L青春ブタ野郎はバニーガール先輩の夢を見ない",
+      "type": "slot",
+      "maker": "オリンピア",
+      "unitPrice": 4.1,
+      "reading": "えるせいしゅんぶたやろうはばにーがーるせんぱいのゆめをみない",
+      "releaseYearMonth": "2026-09",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "L魔女と野獣",
+      "type": "slot",
+      "maker": "オレンジ",
+      "unitPrice": 4.7,
+      "reading": "えるまじょとやじゅう",
+      "releaseYearMonth": "2026-12",
+      "makerGroup": "藤商事系"
+    },
+    {
+      "name": "L魔法少女にあこがれて",
+      "type": "slot",
+      "maker": "ニューギン",
+      "unitPrice": 3.2,
+      "reading": "えるまほうしょうじょにあこがれて",
+      "releaseYearMonth": "2026-10",
+      "makerGroup": "ニューギン系"
+    },
+    {
+      "name": "L魔法少女育成計画",
+      "type": "slot",
+      "maker": "カルミナ",
+      "unitPrice": 4.1,
+      "reading": "えるまほうしょうじょいくせいけいかく",
+      "releaseYearMonth": "2027-03",
+      "makerGroup": "カルミナ"
+    },
+    {
+      "name": "L麻雀物語",
+      "type": "slot",
+      "maker": "オリンピアエステート",
+      "unitPrice": 3.5,
+      "reading": "えるまーじゃんものがたり",
+      "releaseYearMonth": "2025-04",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "PACHISLOT 009 RE:CYBORG",
+      "type": "slot",
+      "maker": "ニューギン",
+      "unitPrice": 3.2,
+      "reading": "ぱちすろっと009あーるいーさいぼーぐ",
+      "releaseYearMonth": "2023-09",
+      "makerGroup": "ニューギン系"
+    },
+    {
+      "name": "SHAKE BONUS TRIGGER",
+      "type": "slot",
+      "maker": "大都技研",
+      "unitPrice": 2.4,
+      "reading": "しぇいくぼーなすとりがー",
+      "releaseYearMonth": "2025-10",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "SLOTバジリスク～甲賀忍法帖～絆2",
+      "type": "slot",
+      "maker": "ミズホ",
+      "unitPrice": 2.3,
+      "reading": "すろっとばジリスクこうがにんぽうちょうきずな2",
+      "releaseYearMonth": "2020-02",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "Sister Quest",
+      "type": "slot",
+      "maker": "カルミナ",
+      "unitPrice": 3.9,
+      "reading": "しすたーくえすと",
+      "releaseYearMonth": "2025-03",
+      "makerGroup": "カルミナ"
+    },
+    {
+      "name": "Sky Love",
+      "type": "slot",
+      "maker": "ネット",
+      "unitPrice": 3.3,
+      "reading": "すかいらぶ",
+      "releaseYearMonth": "2024-02",
+      "makerGroup": "ネット系"
+    },
+    {
+      "name": "Sノリ打ち",
+      "type": "slot",
+      "maker": "ノリ打ち",
+      "unitPrice": 2.0,
+      "reading": "のりうち",
+      "releaseYearMonth": null,
+      "makerGroup": "ノリ打ち"
+    },
+    {
+      "name": "てぃだどんどん",
+      "type": "slot",
+      "maker": "パオン・ディーピー",
+      "unitPrice": 4.0,
+      "reading": "てぃだどんどん",
+      "releaseYearMonth": "2025-03",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "ぱちスロ にゃんこ大戦争 BIGBANG",
+      "type": "slot",
+      "maker": "京楽産業.",
+      "unitPrice": 4.7,
+      "reading": "ぱちすろにゃんこだいせんそうびっぐばん",
+      "releaseYearMonth": "2023-06",
+      "makerGroup": "京楽系"
+    },
+    {
+      "name": "ぱちスロ 乃木坂46",
+      "type": "slot",
+      "maker": "SUN SUN SUN",
+      "unitPrice": 3.1,
+      "reading": "ぱちすろのぎざか46",
+      "releaseYearMonth": "2023-08",
+      "makerGroup": "京楽系"
+    },
+    {
+      "name": "わたしの幸せな結婚",
+      "type": "slot",
+      "maker": "コナミアミューズメント",
+      "unitPrice": 3.4,
+      "reading": "わたしのしあわせなけっこん",
+      "releaseYearMonth": "2025-07",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "アニマルスロット ドッチ",
+      "type": "slot",
+      "maker": "北電子",
+      "unitPrice": 3.5,
+      "reading": "あにまるすろっとどっち",
+      "releaseYearMonth": "2026-04",
+      "makerGroup": "北電子"
+    },
+    {
+      "name": "アレックス ブライト",
+      "type": "slot",
+      "maker": "ユニバーサルブロス",
+      "unitPrice": 2.5,
+      "reading": "あれっくすぶらいと",
+      "releaseYearMonth": "2025-07",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "クレアの秘宝伝 ～はじまりの扉と太陽の石～ ボーナストリガーver.",
+      "type": "slot",
+      "maker": "大都技研",
+      "unitPrice": 2.3,
+      "reading": "くれあのひほうでんはじまりのとびらとたいようのいしぼーなすとりがーばーじょん",
+      "releaseYearMonth": "2025-09",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "ゴーゴージャグラー3",
+      "type": "slot",
+      "maker": "北電子",
+      "unitPrice": 2.0,
+      "reading": "ごーごーじゃぐらー3",
+      "releaseYearMonth": "2023-11",
+      "makerGroup": "北電子"
+    },
+    {
+      "name": "スマスロ BIRDIE WING ‐Golf Girls’ Story‐",
+      "type": "slot",
+      "maker": "ユニバーサルブロス",
+      "unitPrice": 3.8,
+      "reading": "すまろばーでぃーうぃんぐごるふがーるずすとーりー",
+      "releaseYearMonth": "2026-06",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ とある科学の超電磁砲2",
+      "type": "slot",
+      "maker": "藤商事",
+      "unitPrice": 3.2,
+      "reading": "すますろとあるかがくのちょうでんじほう2",
+      "releaseYearMonth": "2025-11",
+      "makerGroup": "藤商事系"
+    },
+    {
+      "name": "スマスロ とある魔術の禁書目録",
+      "type": "slot",
+      "maker": "藤商事",
+      "unitPrice": 3.2,
+      "reading": "すますろとあるまじゅつのきんしょもくろく",
+      "releaseYearMonth": "2023-11",
+      "makerGroup": "藤商事系"
+    },
+    {
+      "name": "スマスロ とある魔術の禁書目録2",
+      "type": "slot",
+      "maker": "藤商事",
+      "unitPrice": 4.1,
+      "reading": "すまーすろとあるまじゅつのきんしょもくろく2",
+      "releaseYearMonth": "2026-08",
+      "makerGroup": "藤商事系"
+    },
+    {
+      "name": "スマスロ とんでもスキルで異世界放浪メシ",
+      "type": "slot",
+      "maker": "コナミアミューズメント",
+      "unitPrice": 3.1,
+      "reading": "すますろとんでもすきるでいせかいほうろうめし",
+      "releaseYearMonth": "2026-08",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "スマスロ やじきた道中記参る!",
+      "type": "slot",
+      "maker": "ユニバーサルブロス",
+      "unitPrice": 3.7,
+      "reading": "すまーすろやじきたどうちゅうきまいる",
+      "releaseYearMonth": "2026-08",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ ようこそ実力至上主義の教室へ",
+      "type": "slot",
+      "maker": "DAXEL",
+      "unitPrice": 3.2,
+      "reading": "すますろようこそじつりょくしじょうしゅぎのきょうしつへ",
+      "releaseYearMonth": "2025-05",
+      "makerGroup": "DAXEL"
+    },
+    {
+      "name": "スマスロ アイドルマスター ミリオンライブ! ネクストプロローグ",
+      "type": "slot",
+      "maker": "山佐",
+      "unitPrice": 3.2,
+      "reading": "すますろあいどるますたーみりおんらいぶねくすとぷろろーぐ",
+      "releaseYearMonth": "2025-04",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロ ギルティクラウン2",
+      "type": "slot",
+      "maker": "アクロス",
+      "unitPrice": 3.0,
+      "reading": "すますろぎるてぃくらうん2",
+      "releaseYearMonth": "2025-06",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ ゲゲゲの鬼太郎 覚醒",
+      "type": "slot",
+      "maker": "藤商事",
+      "unitPrice": 4.3,
+      "reading": "すますろげげげのきたろうかくせい",
+      "releaseYearMonth": "2024-08",
+      "makerGroup": "藤商事系"
+    },
+    {
+      "name": "スマスロ コードギアス 反逆のルルーシュ/復活のルルーシュ",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.2,
+      "reading": "すますろこーどぎあすはんぎゃくのるるーしゅふっかつのるるーしゅ",
+      "releaseYearMonth": "2024-02",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ ゴッドイーター リザレクション",
+      "type": "slot",
+      "maker": "セブンリーグ",
+      "unitPrice": 3.5,
+      "reading": "すまーすろごっどいーたーりざれくしょん",
+      "releaseYearMonth": "2024-07",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロ ゴブリンスレイヤーII",
+      "type": "slot",
+      "maker": "JFJ",
+      "unitPrice": 4.2,
+      "reading": "すまーすろごぶりんすれいやー2",
+      "releaseYearMonth": "2026-02",
+      "makerGroup": "藤商事系"
+    },
+    {
+      "name": "スマスロ ゴールデンカムイ",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.6,
+      "reading": "すまーすろごーるでんかむい",
+      "releaseYearMonth": "2024-04",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ サンダーV",
+      "type": "slot",
+      "maker": "エレコ",
+      "unitPrice": 2.3,
+      "reading": "すまーすろさんだーぶい",
+      "releaseYearMonth": "2026-03",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ シャーマンキング",
+      "type": "slot",
+      "maker": "エレコ",
+      "unitPrice": 4.2,
+      "reading": "すまーすろしゃーまんきんぐ",
+      "releaseYearMonth": "2025-02",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ ストライク・ザ・ブラッド",
+      "type": "slot",
+      "maker": "エンターライズ",
+      "unitPrice": 2.2,
+      "reading": "すまーすろすとらいくざぶらっど",
+      "releaseYearMonth": "2024-04",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "スマスロ ストリートファイター6",
+      "type": "slot",
+      "maker": "レオスター",
+      "unitPrice": 3.9,
+      "reading": "すますろすとりーとふぁいたー6",
+      "releaseYearMonth": "2026-08",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "スマスロ ストリートファイターV 挑戦者の道",
+      "type": "slot",
+      "maker": "エンターライズ",
+      "unitPrice": 2.6,
+      "reading": "すますろすとりーとふぁいたーふぁいぶちょうせんしゃのみち",
+      "releaseYearMonth": "2024-06",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "スマスロ タコスロ",
+      "type": "slot",
+      "maker": "ユニバーサルブロス",
+      "unitPrice": 2.4,
+      "reading": "すますろたこすろ",
+      "releaseYearMonth": "2026-09",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ デビル メイ クライ5 スタイリッシュトライブ",
+      "type": "slot",
+      "maker": "アデリオン",
+      "unitPrice": 3.5,
+      "reading": "すまーすろでびるめいくらい5すたいりっしゅとらいぶ",
+      "releaseYearMonth": "2025-06",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "スマスロ トロピカーナ",
+      "type": "slot",
+      "maker": "ミズホ",
+      "unitPrice": 3.3,
+      "reading": "すまーすろとろぴかーな",
+      "releaseYearMonth": "2024-08",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ ドルアーガの塔",
+      "type": "slot",
+      "maker": "ミズホ",
+      "unitPrice": 2.6,
+      "reading": "すまーすろどるあーがのとう",
+      "releaseYearMonth": "2025-09",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ ハナビ",
+      "type": "slot",
+      "maker": "アクロス",
+      "unitPrice": 2.1,
+      "reading": "すまーすろはなび",
+      "releaseYearMonth": "2026-02",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ バイオハザード ヴィレッジ",
+      "type": "slot",
+      "maker": "アデリオン",
+      "unitPrice": 3.3,
+      "reading": "すますろばいおはざーどゔぃれっじ",
+      "releaseYearMonth": "2024-01",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "スマスロ バイオハザード5",
+      "type": "slot",
+      "maker": "エンターライズ",
+      "unitPrice": 3.1,
+      "reading": "すまーすろばいおはざーど5",
+      "releaseYearMonth": "2025-03",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "スマスロ バイオハザード:ヴェンデッタ",
+      "type": "slot",
+      "maker": "ロデオ",
+      "unitPrice": 3.2,
+      "reading": "すまーすろばいおはざーどゔぇんでった",
+      "releaseYearMonth": "2023-07",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ バイオハザードRE:3",
+      "type": "slot",
+      "maker": "エンターライズ",
+      "unitPrice": 3.4,
+      "reading": "すまーとすろばいおはざーどあーるいー3",
+      "releaseYearMonth": "2026-05",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "スマスロ バベル",
+      "type": "slot",
+      "maker": "ユニバーサルブロス",
+      "unitPrice": 3.8,
+      "reading": "すまーとすろばべる",
+      "releaseYearMonth": "2025-10",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ ビッグドリーム THE GOLDEN PUSHER",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 5.7,
+      "reading": "すまーすろびっぐどりーむざごーるでんぷっしゃー",
+      "releaseYearMonth": "2026-05",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
+      "type": "slot",
+      "maker": "ミズホ",
+      "unitPrice": 3.2,
+      "reading": "すますろまぎあれこーどまほうしょうじょまどかまぎかがいでん",
+      "releaseYearMonth": "2025-04",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ ミリオンゴッド-神々の軌跡-",
+      "type": "slot",
+      "maker": "ミズホ",
+      "unitPrice": 4.6,
+      "reading": "すますろみりおんごっどかみがみのきせき",
+      "releaseYearMonth": "2026-04",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ モンスターハンターライズ",
+      "type": "slot",
+      "maker": "アデリオン",
+      "unitPrice": 3.3,
+      "reading": "すまーすろもんすたーはんたーらいず",
+      "releaseYearMonth": "2024-11",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "スマスロ モンスターハンターライズ：サンブレイク",
+      "type": "slot",
+      "maker": "アデリオン",
+      "unitPrice": 3.2,
+      "reading": "すますろもんすたーはんたーらいずさんぶれいく",
+      "releaseYearMonth": "2026-10",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "スマスロ ラグナドール",
+      "type": "slot",
+      "maker": "ミズホ",
+      "unitPrice": 3.6,
+      "reading": "すまーすろらぐなどーる",
+      "releaseYearMonth": "2026-11",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ リコリス・リコイル",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.2,
+      "reading": "すますろりこりすりこいる",
+      "releaseYearMonth": "2026-09",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ 一方通行 とある魔術の禁書目録",
+      "type": "slot",
+      "maker": "オレンジ",
+      "unitPrice": 3.7,
+      "reading": "すまーすろいっぽうつうこうとあるまじゅつのきんしょもくろく",
+      "releaseYearMonth": "2024-12",
+      "makerGroup": "藤商事系"
+    },
+    {
+      "name": "スマスロ 化物語",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.1,
+      "reading": "すますろばけものがたり",
+      "releaseYearMonth": "2025-12",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ 北斗の拳 激闘",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.3,
+      "reading": "すますろほくとのけんげきとう",
+      "releaseYearMonth": "2027-03",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ 快盗天使ツインエンジェル2",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 2.3,
+      "reading": "すまーすろかいとうてんしついんえんじぇる2",
+      "releaseYearMonth": "2026-12",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ 戦国BASARA GIGA",
+      "type": "slot",
+      "maker": "エンターライズ",
+      "unitPrice": 4.2,
+      "reading": "すまーすろせんごくばさらぎが",
+      "releaseYearMonth": "2023-08",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "スマスロ 攻殻機動隊",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.3,
+      "reading": "すまーとすろこうかくきどうたい",
+      "releaseYearMonth": "2026-02",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ 新鬼武者3",
+      "type": "slot",
+      "maker": "レオスター",
+      "unitPrice": 3.3,
+      "reading": "すまーすろしんおにむしゃ3",
+      "releaseYearMonth": "2025-10",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "スマスロ 沖ドキ!DUO アンコール",
+      "type": "slot",
+      "maker": "メーシー",
+      "unitPrice": 4.6,
+      "reading": "すますろおきどきでゅおあんこーる",
+      "releaseYearMonth": "2025-12",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ 獣王",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 4.0,
+      "reading": "すまーすろじゅうおう",
+      "releaseYearMonth": "2026-10",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ 甲鉄城のカバネリ 海門決戦",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.1,
+      "reading": "すますろこうてつじょうのかばねりかいもんけっせん",
+      "releaseYearMonth": "2026-03",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ 秘宝伝",
+      "type": "slot",
+      "maker": "パオン・ディーピー",
+      "unitPrice": 3.2,
+      "reading": "すますろひほうでん",
+      "releaseYearMonth": "2025-12",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "スマスロ 緑ドン VIVA!情熱南米編 REVIVAL",
+      "type": "slot",
+      "maker": "ユニバーサルブロス",
+      "unitPrice": 3.5,
+      "reading": "すまーすろみどりどんびばじょうねつなんべいへんりばいばる",
+      "releaseYearMonth": "2025-05",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ 聖戦士ダンバイン",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.8,
+      "reading": "すまーとすろせいせんしだんばいん",
+      "releaseYearMonth": "2024-12",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロキングパルサー",
+      "type": "slot",
+      "maker": "山佐ネクスト",
+      "unitPrice": 2.8,
+      "reading": "すまーすろきんぐぱるさー",
+      "releaseYearMonth": "2024-03",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロキン肉マン～7人の悪魔超人編～",
+      "type": "slot",
+      "maker": "セブンリーグ",
+      "unitPrice": 4.4,
+      "reading": "すまーすろきんにくまん7にんのあくまちょうじんへん",
+      "releaseYearMonth": "2023-08",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロケロット5BT",
+      "type": "slot",
+      "maker": "山佐ネクスト",
+      "unitPrice": 2.2,
+      "reading": "すまーすろけろっと5びーてぃー",
+      "releaseYearMonth": "2026-07",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロスーパーブラックジャック",
+      "type": "slot",
+      "maker": "セブンリーグ",
+      "unitPrice": 3.6,
+      "reading": "すまーすろすーぱーぶらっくじゃっく",
+      "releaseYearMonth": "2025-02",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロスーパーリオエース2",
+      "type": "slot",
+      "maker": "山佐ネクスト",
+      "unitPrice": 3.6,
+      "reading": "すまーすろすーぱーりおえーす2",
+      "releaseYearMonth": "2026-05",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロゼーガペインETR",
+      "type": "slot",
+      "maker": "山佐ネクスト",
+      "unitPrice": 3.6,
+      "reading": "すまーすろぜーがぺいんいーてぃーあーる",
+      "releaseYearMonth": "2026-12",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロニューパルサーBT",
+      "type": "slot",
+      "maker": "山佐ネクスト",
+      "unitPrice": 2.3,
+      "reading": "すまーすろにゅーぱるさーびーてぃー",
+      "releaseYearMonth": "2025-06",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロネオプラネット",
+      "type": "slot",
+      "maker": "セブンリーグ",
+      "unitPrice": 3.2,
+      "reading": "すますろねおぷらねっと",
+      "releaseYearMonth": "2025-11",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION",
+      "type": "slot",
+      "maker": "エレコ",
+      "unitPrice": 3.4,
+      "reading": "すまろばじりすくこうがにんぽうちょうきずな2てんぜんぶらっくえでぃしょん",
+      "releaseYearMonth": "2023-12",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロパリピ孔明",
+      "type": "slot",
+      "maker": "山佐",
+      "unitPrice": 3.3,
+      "reading": "すまーとすろぱりぴこうめい",
+      "releaseYearMonth": "2026-10",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロモンキーターンV",
+      "type": "slot",
+      "maker": "山佐",
+      "unitPrice": 3.1,
+      "reading": "すまーすろもんきーたーんぶい",
+      "releaseYearMonth": "2023-12",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロヨルムンガンド",
+      "type": "slot",
+      "maker": "山佐ネクスト",
+      "unitPrice": 3.4,
+      "reading": "すまーとすろよるむんがんど",
+      "releaseYearMonth": "2026-04",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロリノヘブン",
+      "type": "slot",
+      "maker": "山佐",
+      "unitPrice": 3.4,
+      "reading": "すまーすろりのへぶん",
+      "releaseYearMonth": "2022-11",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロワンパンマン",
+      "type": "slot",
+      "maker": "エキサイト",
+      "unitPrice": 3.5,
+      "reading": "すまーすろわんぱんまん",
+      "releaseYearMonth": "2024-08",
+      "makerGroup": "ニューギン系"
+    },
+    {
+      "name": "スマスロ交響詩篇エウレカセブン4 HI‐EVOLUTION",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.0,
+      "reading": "すまーすろこうきょうしへんえうれかせぶん4はいえぼりゅーしょん",
+      "releaseYearMonth": "2024-05",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ劇場版 魔法少女まどか☆マギカ 永遠の物語f‐フォルテ‐",
+      "type": "slot",
+      "maker": "メーシー",
+      "unitPrice": 3.2,
+      "reading": "すますろげきじょうばんまほうしょうじょまどかまぎかえいえんのものがたりえふふぉるて",
+      "releaseYearMonth": "2023-11",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "スマスロ北斗の拳",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.3,
+      "reading": "すますろほくとのけん",
+      "releaseYearMonth": "2023-04",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ北斗の拳 転生の章2",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.5,
+      "reading": "すまーすろほくとのけんてんせいのしょう2",
+      "releaseYearMonth": "2026-01",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ東京リベンジャーズ",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.3,
+      "reading": "すまーすろとうきょうりべんじゃーず",
+      "releaseYearMonth": "2025-09",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ痛いのは嫌なので防御力に極振りしたいと思います。",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.3,
+      "reading": "すまーすろいたいのはいやなのでぼうぎょりょくにきょくふりしたいとおもいます",
+      "releaseYearMonth": "2024-06",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ真・北斗無双",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 4.0,
+      "reading": "すますろしんほくとむそう",
+      "releaseYearMonth": "2024-07",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマスロ転生したらスライムだった件",
+      "type": "slot",
+      "maker": "山佐",
+      "unitPrice": 3.2,
+      "reading": "すますろてんせいしたらすらいむだったけん",
+      "releaseYearMonth": "2023-10",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロ鉄拳6",
+      "type": "slot",
+      "maker": "山佐",
+      "unitPrice": 3.7,
+      "reading": "すまーすろてっけん6",
+      "releaseYearMonth": "2026-01",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "スマスロ頭文字D 2nd",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.4,
+      "reading": "すまろかしらもじでぃーせかんど",
+      "releaseYearMonth": "2024-10",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "スマート沖スロ LBデカハナ",
+      "type": "slot",
+      "maker": "パイオニア",
+      "unitPrice": 2.7,
+      "reading": "すまーとおきすろえるびーでかはな",
+      "releaseYearMonth": "2027-02",
+      "makerGroup": "パイオニア"
+    },
+    {
+      "name": "スマート沖スロ アメイジングライブ",
+      "type": "slot",
+      "maker": "パイオニア",
+      "unitPrice": 3.2,
+      "reading": "すまーとおきすろあめいじんぐらいぶ",
+      "releaseYearMonth": "2025-04",
+      "makerGroup": "パイオニア"
+    },
+    {
+      "name": "スマート沖スロ スターハナハナ",
+      "type": "slot",
+      "maker": "パイオニア",
+      "unitPrice": 1.9,
+      "reading": "すまーとおきすろすたーはなはな",
+      "releaseYearMonth": "2025-01",
+      "makerGroup": "パイオニア"
+    },
+    {
+      "name": "スマート沖スロ ダークハイビ",
+      "type": "slot",
+      "maker": "ピーセカンド",
+      "unitPrice": 3.9,
+      "reading": "すまーとおきすろだーくはいび",
+      "releaseYearMonth": "2026-06",
+      "makerGroup": "ピーセカンド"
+    },
+    {
+      "name": "スマート沖スロ ドラゴンハナハナ～閃光～",
+      "type": "slot",
+      "maker": "パイオニア",
+      "unitPrice": 1.9,
+      "reading": "すまーとおきすろどらごんはなはなせんこう",
+      "releaseYearMonth": "2024-03",
+      "makerGroup": "パイオニア"
+    },
+    {
+      "name": "スマート沖スロ ニューキングハナハナV",
+      "type": "slot",
+      "maker": "パイオニア",
+      "unitPrice": 2.4,
+      "reading": "すまーとおきすろにゅーきんぐはなはなぶい",
+      "releaseYearMonth": "2026-01",
+      "makerGroup": "パイオニア"
+    },
+    {
+      "name": "スマート沖スロ ハイハイシオサイRe",
+      "type": "slot",
+      "maker": "パイオニア",
+      "unitPrice": 3.9,
+      "reading": "すまーとおきすろはいはいしおさいあーるいー",
+      "releaseYearMonth": "2026-11",
+      "makerGroup": "パイオニア"
+    },
+    {
+      "name": "スマート沖スロ 超華祭",
+      "type": "slot",
+      "maker": "パイオニア",
+      "unitPrice": 2.6,
+      "reading": "すまーとおきすろちょうかさい",
+      "releaseYearMonth": "2024-11",
+      "makerGroup": "パイオニア"
+    },
+    {
+      "name": "スロット Re:ゼロから始める異世界生活 season2",
+      "type": "slot",
+      "maker": "パオン・ディーピー",
+      "unitPrice": 4.1,
+      "reading": "すろっとりぜろからはじめるいせかいせいかつしーずん2",
+      "releaseYearMonth": "2024-10",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "スロット ソードアート・オンライン",
+      "type": "slot",
+      "maker": "大都技研",
+      "unitPrice": 3.1,
+      "reading": "すろっとそーどあーとおんらいん",
+      "releaseYearMonth": "2023-05",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "スロット ソードアート・オンラインⅡ",
+      "type": "slot",
+      "maker": "パオン・ディーピー",
+      "unitPrice": 4.1,
+      "reading": "すろっとそーどあーとおんらいん2",
+      "releaseYearMonth": "2026-06",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "スロット ゾンビランドサガ",
+      "type": "slot",
+      "maker": "大都技研",
+      "unitPrice": 2.8,
+      "reading": "すろっとぞんびらんどさが",
+      "releaseYearMonth": "2024-07",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "スロット ワールドダイスター",
+      "type": "slot",
+      "maker": "パオン・ディーピー",
+      "unitPrice": 4.1,
+      "reading": "すろっとわーるどだいすたー",
+      "releaseYearMonth": "2026-08",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "スロット 冴えない彼女の育てかた",
+      "type": "slot",
+      "maker": "サボハニ",
+      "unitPrice": 2.6,
+      "reading": "すろっとさえないひろいんのそだてかた",
+      "releaseYearMonth": "2024-02",
+      "makerGroup": null
+    },
+    {
+      "name": "チバリヨ2",
+      "type": "slot",
+      "maker": "NET",
+      "unitPrice": 4.5,
+      "reading": "ちばりよ2",
+      "releaseYearMonth": "2024-03",
+      "makerGroup": "ネット系"
+    },
+    {
+      "name": "チバリヨ2プラス",
+      "type": "slot",
+      "maker": "ネット",
+      "unitPrice": 4.3,
+      "reading": "ちばりよ2ぷらす",
+      "releaseYearMonth": "2025-01",
+      "makerGroup": "ネット系"
+    },
+    {
+      "name": "バーニングエクスプレス",
+      "type": "slot",
+      "maker": "北電子",
+      "unitPrice": 3.5,
+      "reading": "ばーにんぐえくすぷれす",
+      "releaseYearMonth": "2025-12",
+      "makerGroup": "北電子"
+    },
+    {
+      "name": "パチスロ かぐや様は告らせたい",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 4.2,
+      "reading": "ぱちすろかぐやさまはこくらせたい",
+      "releaseYearMonth": "2024-09",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "パチスロ からくりサーカス",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 4.1,
+      "reading": "ぱちすろからくりさーかす",
+      "releaseYearMonth": "2023-07",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "パチスロ ケンガンアシュラ",
+      "type": "slot",
+      "maker": "ネット",
+      "unitPrice": 3.8,
+      "reading": "ぱちすろけんがんあしゅら",
+      "releaseYearMonth": "2023-11",
+      "makerGroup": "ネット系"
+    },
+    {
+      "name": "パチスロ バイオハザード RE:2",
+      "type": "slot",
+      "maker": "アデリオン",
+      "unitPrice": 3.1,
+      "reading": "ぱちすろばいおはざーどあーるいー2",
+      "releaseYearMonth": "2022-10",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "パチスロ 新鬼武者2",
+      "type": "slot",
+      "maker": "エンターライズ",
+      "unitPrice": 3.3,
+      "reading": "ぱちすろしんおにむしゃ2",
+      "releaseYearMonth": "2022-08",
+      "makerGroup": "エンターライズ系"
+    },
+    {
+      "name": "パチスロ 転生したら剣でした",
+      "type": "slot",
+      "maker": "コナミアミューズメント",
+      "unitPrice": 3.1,
+      "reading": "ぱちすろてんせいしたらけんでした",
+      "releaseYearMonth": "2025-08",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "パチスロ 革命機ヴァルヴレイヴ",
+      "type": "slot",
+      "maker": "SANKYO",
+      "unitPrice": 4.5,
+      "reading": "ぱちすろかくめいきゔぁるゔれいゔ",
+      "releaseYearMonth": "2022-11",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "パチスロL黄門ちゃま天",
+      "type": "slot",
+      "maker": "オリンピア",
+      "unitPrice": 3.7,
+      "reading": "ぱちすろえるこうもんちゃまてん",
+      "releaseYearMonth": "2024-09",
+      "makerGroup": "平和系"
+    },
+    {
+      "name": "パチスロ機動戦士ガンダムユニコーン",
+      "type": "slot",
+      "maker": "ビスティ",
+      "unitPrice": 3.2,
+      "reading": "ぱちすろきどうせんしがんだむゆにこーん",
+      "releaseYearMonth": "2023-03",
+      "makerGroup": "SANKYO系"
+    },
+    {
+      "name": "パチスロ花の慶次～佐渡攻めの章～",
+      "type": "slot",
+      "maker": "EXCITE",
+      "unitPrice": 3.7,
+      "reading": "ぱちすろはなのけいじさどぜめのしょう",
+      "releaseYearMonth": "2023-12",
+      "makerGroup": "ニューギン系"
+    },
+    {
+      "name": "パチスロ見える子ちゃん",
+      "type": "slot",
+      "maker": "パイオニア",
+      "unitPrice": 3.3,
+      "reading": "ぱちすろみえるこちゃん",
+      "releaseYearMonth": "2026-09",
+      "makerGroup": "パイオニア"
+    },
+    {
+      "name": "プリズムナナ",
+      "type": "slot",
+      "maker": "カルミナ",
+      "unitPrice": 3.8,
+      "reading": "ぷりずむなな",
+      "releaseYearMonth": "2025-12",
+      "makerGroup": "カルミナ"
+    },
+    {
+      "name": "マイジャグラーVI",
+      "type": "slot",
+      "maker": "北電子",
+      "unitPrice": 2.0,
+      "reading": "まいじゃぐらーしっくす",
+      "releaseYearMonth": "2026-10",
+      "makerGroup": "北電子"
+    },
+    {
+      "name": "マジカルハロウィン ボーナストリガー",
+      "type": "slot",
+      "maker": "コナミアミューズメント",
+      "unitPrice": 2.3,
+      "reading": "まじかるはろうぃんぼーなすとりがー",
+      "releaseYearMonth": "2025-09",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "マジカルハロウィン8",
+      "type": "slot",
+      "maker": "コナミアミューズメント",
+      "unitPrice": 2.5,
+      "reading": "まじかるはろうぃん8",
+      "releaseYearMonth": "2023-12",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "マタドールIII",
+      "type": "slot",
+      "maker": "北電子",
+      "unitPrice": 2.4,
+      "reading": "またどーるすりー",
+      "releaseYearMonth": "2025-08",
+      "makerGroup": "北電子"
+    },
+    {
+      "name": "ミスタージャグラー",
+      "type": "slot",
+      "maker": "北電子",
+      "unitPrice": 2.0,
+      "reading": "みすたーじゃぐらー",
+      "releaseYearMonth": "2024-07",
+      "makerGroup": "北電子"
+    },
+    {
+      "name": "モグモグ風林火山 大海戦の巻",
+      "type": "slot",
+      "maker": "ネット",
+      "unitPrice": 4.2,
+      "reading": "もぐもぐふうりんかざんだいかいせんのまき",
+      "releaseYearMonth": "2026-09",
+      "makerGroup": "ネット系"
+    },
+    {
+      "name": "モンキーターンⅣ",
+      "type": "slot",
+      "maker": "山佐",
+      "unitPrice": 2.8,
+      "reading": "もんきーたーん4",
+      "releaseYearMonth": "2020-05",
+      "makerGroup": "山佐系"
+    },
+    {
+      "name": "ヤバチバ",
+      "type": "slot",
+      "maker": "ネット",
+      "unitPrice": 5.7,
+      "reading": "やばちば",
+      "releaseYearMonth": "2026-07",
+      "makerGroup": "ネット系"
+    },
+    {
+      "name": "ローティス",
+      "type": "slot",
+      "maker": "北電子",
+      "unitPrice": 4.6,
+      "reading": "ろーてぃす",
+      "releaseYearMonth": "2026-07",
+      "makerGroup": "北電子"
+    },
+    {
+      "name": "七つの魔剣が支配する",
+      "type": "slot",
+      "maker": "コナミアミューズメント",
+      "unitPrice": 3.2,
+      "reading": "ななつのまけんがしはいする",
+      "releaseYearMonth": "2025-01",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "今日から俺は!! パチスロ編",
+      "type": "slot",
+      "maker": "コナミアミューズメント",
+      "unitPrice": 2.9,
+      "reading": "きょうからおれはぱちすろへん",
+      "releaseYearMonth": "2024-10",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "吉宗",
+      "type": "slot",
+      "maker": "サボハニ",
+      "unitPrice": 4.0,
+      "reading": "よしむね",
+      "releaseYearMonth": "2025-04",
+      "makerGroup": null
+    },
+    {
+      "name": "吉宗RISING",
+      "type": "slot",
+      "maker": "サボハニ",
+      "unitPrice": 4.0,
+      "reading": "よしむねらいじんぐ",
+      "releaseYearMonth": "2024-01",
+      "makerGroup": null
+    },
+    {
+      "name": "回胴黙示録カイジ 狂宴",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.1,
+      "reading": "かいどうもくしろくかいじきょうえん",
+      "releaseYearMonth": "2025-03",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "忍魂参 ～奥義皆伝ノ章～",
+      "type": "slot",
+      "maker": "大都技研",
+      "unitPrice": 3.4,
+      "reading": "にんこんさんおうぎかいでんのしょう",
+      "releaseYearMonth": "2024-03",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "戦国コレクション5超極楽LOOP",
+      "type": "slot",
+      "maker": "コナミアミューズメント",
+      "unitPrice": 4.0,
+      "reading": "せんごくこれくしょん5ちょうごくらくるーぷ",
+      "releaseYearMonth": "2023-09",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "戦国コレクション6",
+      "type": "slot",
+      "maker": "コナミアミューズメント",
+      "unitPrice": 3.1,
+      "reading": "せんごくこれくしょん6",
+      "releaseYearMonth": "2026-07",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "押忍!番長4",
+      "type": "slot",
+      "maker": "大都技研",
+      "unitPrice": 3.1,
+      "reading": "おすばんちょう4",
+      "releaseYearMonth": "2024-04",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "押忍!番長番付",
+      "type": "slot",
+      "maker": "パオン・ディーピー",
+      "unitPrice": 3.4,
+      "reading": "おすばんちょうばんづけ",
+      "releaseYearMonth": "2026-12",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "押忍！番長ZERO",
+      "type": "slot",
+      "maker": "パオン・ディーピー",
+      "unitPrice": 2.7,
+      "reading": "おすばんちょうぜろ",
+      "releaseYearMonth": "2022-01",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "桃太郎電鉄 ～パチスロも定番!～",
+      "type": "slot",
+      "maker": "コナミアミューズメント",
+      "unitPrice": 3.1,
+      "reading": "ももたろうでんてつぱちすろもていばん",
+      "releaseYearMonth": "2024-12",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "沖ドキ！GOLD",
+      "type": "slot",
+      "maker": "メーシー",
+      "unitPrice": 3.8,
+      "reading": "おきどきごーるど",
+      "releaseYearMonth": "2022-12",
+      "makerGroup": "ユニバーサル系"
+    },
+    {
+      "name": "甲鉄城のカバネリ",
+      "type": "slot",
+      "maker": "サミー",
+      "unitPrice": 3.0,
+      "reading": "こうてつじょうのかばねり",
+      "releaseYearMonth": "2022-07",
+      "makerGroup": "セガサミー系"
+    },
+    {
+      "name": "真打 吉宗",
+      "type": "slot",
+      "maker": "大都技研",
+      "unitPrice": 4.5,
+      "reading": "しんうちよしむね",
+      "releaseYearMonth": "2026-04",
+      "makerGroup": "大都技研系"
+    },
+    {
+      "name": "翔べ!ハーレムエース",
+      "type": "slot",
+      "maker": "ネット",
+      "unitPrice": 2.4,
+      "reading": "とべはーれむえーす",
+      "releaseYearMonth": "2025-06",
+      "makerGroup": "ネット系"
+    },
+    {
+      "name": "設定狙い+バイト",
+      "type": "slot",
+      "maker": "設定バイト",
+      "unitPrice": null,
+      "reading": "せっていねらいばいと",
+      "releaseYearMonth": null,
+      "makerGroup": "設定バイト"
+    },
+    {
+      "name": "賞金首Angel",
+      "type": "slot",
+      "maker": "ネット",
+      "unitPrice": 3.1,
+      "reading": "しょうきんくびえんじぇる",
+      "releaseYearMonth": "2024-07",
+      "makerGroup": "ネット系"
+    },
+    {
+      "name": "銀河英雄伝説 Die Neue These",
+      "type": "slot",
+      "maker": "コナミアミューズメント",
+      "unitPrice": 3.0,
+      "reading": "ぎんがえいゆうでんせつでぃーのいえてーぜ",
+      "releaseYearMonth": "2025-12",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "防空少女ラブキューレ2～極限の共鳴～",
+      "type": "slot",
+      "maker": "KPE",
+      "unitPrice": 2.6,
+      "reading": "ぼうくうしょうじょらぶきゅーれ2きょくげんのきょうめい",
+      "releaseYearMonth": "2023-08",
+      "makerGroup": "コナミ系"
+    },
+    {
+      "name": "麻雀格闘倶楽部 覚醒",
+      "type": "slot",
+      "maker": "コナミアミューズメント",
+      "unitPrice": 2.6,
+      "reading": "まーじゃんかくとうくらぶかくせい",
+      "releaseYearMonth": "2023-09",
+      "makerGroup": "コナミ系"
+    }
+  ],
+  "makerGroups": [
+    {
+      "maker": "DAXEL",
+      "group": "DAXEL"
+    },
+    {
+      "maker": "D-light",
+      "group": "Daiichi系"
+    },
+    {
+      "maker": "Daiichi",
+      "group": "Daiichi系"
+    },
+    {
+      "maker": "アイドル",
+      "group": "Daiichi系"
+    },
+    {
+      "maker": "ディ・ライト",
+      "group": "Daiichi系"
+    },
+    {
+      "maker": "SANKYO",
+      "group": "SANKYO系"
+    },
+    {
+      "maker": "ビスティ",
+      "group": "SANKYO系"
+    },
+    {
+      "maker": "アデリオン",
+      "group": "エンターライズ系"
+    },
+    {
+      "maker": "エンターライズ",
+      "group": "エンターライズ系"
+    },
+    {
+      "maker": "レオスター",
+      "group": "エンターライズ系"
+    },
+    {
+      "maker": "オーイズミ",
+      "group": "オーイズミ"
+    },
+    {
+      "maker": "カルミナ",
+      "group": "カルミナ"
+    },
+    {
+      "maker": "KPE",
+      "group": "コナミ系"
+    },
+    {
+      "maker": "コナミ",
+      "group": "コナミ系"
+    },
+    {
+      "maker": "コナミアミューズメント",
+      "group": "コナミ系"
+    },
+    {
+      "maker": "サンセイR&D",
+      "group": "サンセイR&D"
+    },
+    {
+      "maker": "サミー",
+      "group": "セガサミー系"
+    },
+    {
+      "maker": "ロデオ",
+      "group": "セガサミー系"
+    },
+    {
+      "maker": "EXCITE",
+      "group": "ニューギン系"
+    },
+    {
+      "maker": "エキサイト",
+      "group": "ニューギン系"
+    },
+    {
+      "maker": "ニューギン",
+      "group": "ニューギン系"
+    },
+    {
+      "maker": "NET",
+      "group": "ネット系"
+    },
+    {
+      "maker": "ネット",
+      "group": "ネット系"
+    },
+    {
+      "maker": "ノリ打ち",
+      "group": "ノリ打ち"
+    },
+    {
+      "maker": "パイオニア",
+      "group": "パイオニア"
+    },
+    {
+      "maker": "ピーセカンド",
+      "group": "ピーセカンド"
+    },
+    {
+      "maker": "ベルコ",
+      "group": "ベルコ系"
+    },
+    {
+      "maker": "ヤーマ",
+      "group": "ベルコ系"
+    },
+    {
+      "maker": "ボーダー",
+      "group": "ボーダー"
+    },
+    {
+      "maker": "マルホン",
+      "group": "マルホン"
+    },
+    {
+      "maker": "アクロス",
+      "group": "ユニバーサル系"
+    },
+    {
+      "maker": "エレコ",
+      "group": "ユニバーサル系"
+    },
+    {
+      "maker": "ミズホ",
+      "group": "ユニバーサル系"
+    },
+    {
+      "maker": "メーシー",
+      "group": "ユニバーサル系"
+    },
+    {
+      "maker": "ユニバーサルブロス",
+      "group": "ユニバーサル系"
+    },
+    {
+      "maker": "SANYO",
+      "group": "三洋系"
+    },
+    {
+      "maker": "サンスリー",
+      "group": "三洋系"
+    },
+    {
+      "maker": "三洋物産",
+      "group": "三洋系"
+    },
+    {
+      "maker": "享楽",
+      "group": "享楽"
+    },
+    {
+      "maker": "OK!!",
+      "group": "京楽系"
+    },
+    {
+      "maker": "SUN SUN SUN",
+      "group": "京楽系"
+    },
+    {
+      "maker": "オッケー.",
+      "group": "京楽系"
+    },
+    {
+      "maker": "京楽",
+      "group": "京楽系"
+    },
+    {
+      "maker": "京楽産業.",
+      "group": "京楽系"
+    },
+    {
+      "maker": "エフ",
+      "group": "円谷フィールズ系"
+    },
+    {
+      "maker": "スパイキー",
+      "group": "円谷フィールズ系"
+    },
+    {
+      "maker": "新日テクノロジー",
+      "group": "円谷フィールズ系"
+    },
+    {
+      "maker": "北電子",
+      "group": "北電子"
+    },
+    {
+      "maker": "パオン・ディーピー",
+      "group": "大都技研系"
+    },
+    {
+      "maker": "大都技研",
+      "group": "大都技研系"
+    },
+    {
+      "maker": "セブンリーグ",
+      "group": "山佐系"
+    },
+    {
+      "maker": "山佐",
+      "group": "山佐系"
+    },
+    {
+      "maker": "山佐ネクスト",
+      "group": "山佐系"
+    },
+    {
+      "maker": "岡崎産業",
+      "group": "岡崎産業"
+    },
+    {
+      "maker": "アムテックス",
+      "group": "平和系"
+    },
+    {
+      "maker": "オリンピア",
+      "group": "平和系"
+    },
+    {
+      "maker": "オリンピアエステート",
+      "group": "平和系"
+    },
+    {
+      "maker": "平和",
+      "group": "平和系"
+    },
+    {
+      "maker": "清龍ゲームジャパン",
+      "group": "清龍ゲームジャパン"
+    },
+    {
+      "maker": "JFJ",
+      "group": "藤商事系"
+    },
+    {
+      "maker": "オレンジ",
+      "group": "藤商事系"
+    },
+    {
+      "maker": "藤商事",
+      "group": "藤商事系"
+    },
+    {
+      "maker": "設定バイト",
+      "group": "設定バイト"
+    }
+  ]
+}
